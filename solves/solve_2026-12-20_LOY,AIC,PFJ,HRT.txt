@@ -1,0 +1,4 @@
+3 solutions to 20/12/2026's letter-boxed
+['FIJI', 'IOTA', 'APOCRYPHAL']
+['JOTA', 'APOCRYPHAL', 'LIFT']
+['RAJA', 'APOCRYPHAL', 'LIFT']
